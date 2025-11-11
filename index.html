@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Random User Fetching</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="container">
+    <h1>Generating a random user</h1>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="field">
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option value="">Any</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="nat">Nationality</label>
+        <select id="nat">
+          <option value="">Any</option>
+          <option value="US">US</option>
+          <option value="GB">GB</option>
+          <option value="FR">FR</option>
+          <option value="DE">DE</option>
+          <option value="ES">ES</option>
+          <option value="TR">TR</option>
+          <option value="BR">BR</option>
+          <option value="CA">CA</option>
+          <option value="AU">AU</option>
+        </select>
+      </div>
+
+      <button id="fetchBtn" class="primary">Generate New User</button>
+    </section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="card" class="card hidden">
+      <div class="avatar-wrap">
+        <img id="avatar" alt="User photo" />
+      </div>
+      <div class="info">
+        <h2 id="fullName">—</h2>
+        <p><strong>Email:</strong> <span id="email">—</span></p>
+        <p><strong>Phone:</strong> <span id="phone">—</span></p>
+        <p><strong>Location:</strong> <span id="location">—</span></p>
+        <p><strong>Nationality:</strong> <span id="nationality">—</span></p>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
